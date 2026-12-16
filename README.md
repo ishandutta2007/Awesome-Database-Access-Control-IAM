@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Teleport Enterprise](https://goteleport.com)**  
-
-  Identity-first infrastructure access platform issuing short-lived X.509 certificates and JWTs for PostgreSQL, MySQL, MongoDB, SQL Server, and Redis with MFA, RBAC, and per-query session recording.
-
-
-
-- **[StrongDM](https://strongdm.com)**  
-
-  Zero-trust Privileged Access Management (PAM) and infrastructure access proxy centralizing SSO/MFA authentication, just-in-time database permissions, and full SQL query recording.
-
-
-
-- **[MongoDB Atlas Identity and Access Management (IAM)](https://mongodb.com)**  
-
-  Cloud-native database IAM uniting AWS IAM role authentication, OIDC/OAuth 2.0 workforce identity federation, X.509 certificates, and granular custom database roles.
-
-
-
-- **[Okta Workforce Identity Cloud](https://okta.com)**  
-
-  Enterprise Identity and Access Management (IAM) platform providing centralized SSO, adaptive MFA, SCIM provisioning, and Privileged Access governance across cloud databases and access proxies.
-
-
-
-- **[Microsoft Entra ID (formerly Azure AD)](https://microsoft.com)**  
-
-  Cloud identity and access management service enabling passwordless managed-identity and Entra ID token authentication for Azure SQL, PostgreSQL, MySQL, Cosmos DB, and Snowflake.
-
-
-
-- **[CyberArk Privileged Access Manager](https://cyberark.com)**  
-
-  Enterprise PAM and identity security platform automating database credential vaulting, session isolation, least-privilege elevation, and threat analytics for critical databases.
-
-
-
-- **[SailPoint Identity Security Cloud](https://sailpoint.com)**  
-
-  AI-driven Identity Governance and Administration (IGA) platform automating database access certifications, separation-of-duties (SoD) policies, and lifecycle role provisioning.
-
-
-
-- **[Saviynt Enterprise Identity Cloud](https://saviynt.com)**  
-
-  Converged cloud IGA and Privileged Access Management suite governing fine-grained application and database entitlements, JIT access requests, and compliance audits.
-
-
-
-- **[Ping Identity](https://pingidentity.com)**  
-
-  Enterprise identity security platform delivering federated OAuth2/OIDC tokens, MFA, and zero-trust policy enforcement for hybrid cloud data platforms.
-
-
-
-- **[Auth0 (by Okta)](https://auth0.com)**  
-
-  Developer-centric authentication and authorization platform issuing short-lived OIDC/JWT tokens used to authenticate applications and users against modern database proxies.
+| Product | Description | Pricing (Starting Tier) | Free Tier / Trial Limits | Company Size (Revenue / Valuation) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Microsoft Entra ID (formerly Azure AD)](https://microsoft.com)** | Cloud identity and access management service enabling passwordless managed-identity and Entra ID token authentication for Azure SQL, PostgreSQL, MySQL, Cosmos DB, and Snowflake. | **$7 / user / month** (Entra ID P1; P2 at $10/user/mo) | **Free Forever:** $0 for basic directory, SSO & security defaults (no Conditional Access, PIM, or Identity Protection); **External ID:** first 50,000 MAUs/month free | **>$20B+ annual revenue** (Microsoft Security; Microsoft Cloud >$250B+/yr) |
+| **[Okta Workforce Identity Cloud](https://okta.com)** | Enterprise Identity and Access Management (IAM) platform providing centralized SSO, adaptive MFA, SCIM provisioning, and Privileged Access governance across cloud databases and access proxies. | **$6 / user / month** (Starter tier, billed annually; $1,500/yr min) | **30-day free trial** (sandbox environment, typically capped at ~100 users for SSO/MFA evaluation) | **~$2.92B annual revenue** (FY26; ~$3.17B TTM) |
+| **[Auth0 (by Okta)](https://auth0.com)** | Developer-centric authentication and authorization platform issuing short-lived OIDC/JWT tokens used to authenticate applications and users against modern database proxies. | **$35 / month** (B2C Essentials, up to 500 MAUs; B2B Essentials from $150/mo) | **Free Forever:** Up to **25,000 MAUs**, unlimited social connections, 1 custom domain, and 5 B2B organizations | **~$2.92B annual revenue** (parent Okta FY26) |
+| **[MongoDB Atlas Identity and Access Management (IAM)](https://mongodb.com)** | Cloud-native database IAM uniting AWS IAM role authentication, OIDC/OAuth 2.0 workforce identity federation, X.509 certificates, and granular custom database roles. | **$0.011 / hour** (Flex tier, capped ~$30/mo; Dedicated M10 from $0.08/hr / ~$56/mo) | **Free Forever (M0):** 512 MB storage, shared RAM/vCPU, 1 free cluster per project, no automated backups | **~$2.46B annual revenue** ($2.78B TTM; ~$19B–$21B market cap) |
+| **[CyberArk Privileged Access Manager](https://cyberark.com)** | Enterprise PAM and identity security platform automating database credential vaulting, session isolation, least-privilege elevation, and threat analytics for critical databases. | **~$44,000 / year** (Privilege Cloud SaaS baseline 25-user package; ~$800–$1,200/user/yr) | **30-day sales-assisted PoC** (Privilege Cloud test tenant limited to ~20 test users; no self-serve free tier) | **~$1.36B annual revenue** ($1.44B ARR; ~$20.6B market cap) |
+| **[SailPoint Identity Security Cloud](https://sailpoint.com)** | AI-driven Identity Governance and Administration (IGA) platform automating database access certifications, separation-of-duties (SoD) policies, and lifecycle role provisioning. | **~$75,000 / year** (mid-market/enterprise entry; ~$30–$90+ per identity/yr) | **Sales-led demo / PoC only** (no public self-serve free trial or personal sandbox) | **~$1.22B TTM revenue** ($1.38B ARR; ~$13B valuation) |
+| **[Ping Identity](https://pingidentity.com)** | Enterprise identity security platform delivering federated OAuth2/OIDC tokens, MFA, and zero-trust policy enforcement for hybrid cloud data platforms. | **$3 / user / month** (PingOne for Workforce Essential, billed annually) | **30-day free trial** (full PingOne cloud evaluation environment) | **~$800M+ ARR** ($2.8B acquisition valuation) |
+| **[Saviynt Enterprise Identity Cloud](https://saviynt.com)** | Converged cloud IGA and Privileged Access Management suite governing fine-grained application and database entitlements, JIT access requests, and compliance audits. | **~$15–$25 / user / month** (est. base per-identity subscription; enterprise deployments $360K+/yr) | **Free Tier (Zuma Insights):** AI identity security insights only; **Sales-led PoC** for core EIC (no self-serve time-limited trial) | **~$300M+ ARR** (~$3B valuation) |
+| **[Teleport Enterprise](https://goteleport.com)** | Identity-first infrastructure access platform issuing short-lived X.509 certificates and JWTs for PostgreSQL, MySQL, MongoDB, SQL Server, and Redis with MFA, RBAC, and per-query session recording. | **~$50,000 / year** (Enterprise minimum contract commitment, usage-based on MAUs & protected resources) | **14-day free trial** (cloud/enterprise); **Community Edition** free for small teams/hobbyists with commercial revenue/headcount & SSO limits | **~$1.1B valuation** (private, undisclosed revenue) |
+| **[StrongDM](https://strongdm.com)** | Zero-trust Privileged Access Management (PAM) and infrastructure access proxy centralizing SSO/MFA authentication, just-in-time database permissions, and full SQL query recording. | **~$50 / user / month** (typically 10–20 seat minimum) | **14-day free trial** (sales-coordinated evaluation; no permanent free tier) | **~$16M–$38M est. ARR** (~$270M valuation prior to Delinea acquisition) |
 
 
 
