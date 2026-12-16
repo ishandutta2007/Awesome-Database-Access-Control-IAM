@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="100%" height="320" role="img" aria-label="Awesome Database Access Control (IAM) Banner">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a" />
+      <stop offset="50%" stop-color="#1e1b4b" />
+      <stop offset="100%" stop-color="#0f172a" />
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="50%" stop-color="#818cf8" />
+      <stop offset="100%" stop-color="#c084fc" />
+    </linearGradient>
+    <radialGradient id="orb1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="orb2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#a855f7" stop-opacity="0.25" />
+      <stop offset="100%" stop-color="#a855f7" stop-opacity="0" />
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#334155" stroke-width="0.6" stroke-opacity="0.35" />
+    </pattern>
+  </defs>
+
+  <!-- Background Layer -->
+  <rect width="1200" height="320" rx="16" fill="url(#bgGrad)" />
+  <rect width="1200" height="320" rx="16" fill="url(#grid)" />
+
+  <!-- Animated Background Orbs & Flow Lines (kept behind foreground text) -->
+  <g id="background-dynamics">
+    <circle cx="220" cy="110" r="150" fill="url(#orb1)">
+      <animate attributeName="cx" values="220;280;220" dur="10s" repeatCount="indefinite" />
+      <animate attributeName="cy" values="110;150;110" dur="10s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="980" cy="210" r="170" fill="url(#orb2)">
+      <animate attributeName="cx" values="980;910;980" dur="12s" repeatCount="indefinite" />
+      <animate attributeName="cy" values="210;170;210" dur="12s" repeatCount="indefinite" />
+    </circle>
+
+    <!-- Subtle animated zero-trust data flow paths -->
+    <path d="M 40 270 Q 300 220 600 265 T 1160 250" fill="none" stroke="url(#accentGrad)" stroke-width="1.5" stroke-opacity="0.35" stroke-dasharray="8 8">
+      <animate attributeName="stroke-dashoffset" from="0" to="-64" dur="4s" repeatCount="indefinite" />
+    </path>
+    <path d="M 40 55 Q 350 95 650 50 T 1160 70" fill="none" stroke="url(#accentGrad)" stroke-width="1.5" stroke-opacity="0.25" stroke-dasharray="6 10">
+      <animate attributeName="stroke-dashoffset" from="0" to="64" dur="5s" repeatCount="indefinite" />
+    </path>
+  </g>
+
+  <!-- Foreground Layer: Title, Subtitle, and Feature Pills (always on top) -->
+  <g id="foreground-content">
+    <text x="600" y="130" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="42" font-weight="800" fill="#f8fafc" letter-spacing="-0.5">
+      Awesome Database Access Control (IAM)
+    </text>
+    <rect x="340" y="148" width="520" height="3" rx="1.5" fill="url(#accentGrad)" />
+    <text x="600" y="188" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="19" font-weight="500" fill="#cbd5e1">
+      Zero-Trust Proxies • Dynamic Credentials • Short-Lived Certs • JIT Governance
+    </text>
+
+    <!-- Feature Pills -->
+    <g transform="translate(235, 222)" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="600">
+      <rect x="0" y="0" width="160" height="32" rx="16" fill="#1e293b" stroke="#38bdf8" stroke-opacity="0.5" />
+      <text x="80" y="21" text-anchor="middle" fill="#e0f2fe">OIDC / SAML / LDAP</text>
+
+      <rect x="180" y="0" width="175" height="32" rx="16" fill="#1e293b" stroke="#818cf8" stroke-opacity="0.5" />
+      <text x="267.5" y="21" text-anchor="middle" fill="#e0e7ff">Ephemeral Credentials</text>
+
+      <rect x="375" y="0" width="165" height="32" rx="16" fill="#1e293b" stroke="#a855f7" stroke-opacity="0.5" />
+      <text x="457.5" y="21" text-anchor="middle" fill="#f3e8ff">X.509 &amp; mTLS Auth</text>
+
+      <rect x="560" y="0" width="170" height="32" rx="16" fill="#1e293b" stroke="#34d399" stroke-opacity="0.5" />
+      <text x="645" y="21" text-anchor="middle" fill="#d1fae5">SQL Session Audit</text>
+    </g>
+  </g>
+</svg>
